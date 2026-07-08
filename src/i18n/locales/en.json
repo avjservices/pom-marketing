@@ -1,0 +1,216 @@
+{
+  "nav": {
+    "features": "Features",
+    "parishes": "For Parishes",
+    "dioceses": "For Dioceses",
+    "platform": "Platform",
+    "demo": "Request a Demo"
+  },
+  "hero": {
+    "badge": "For Catholic Parishes & Dioceses",
+    "title": "One place for your parish records, your communities, and your people.",
+    "subtitle": "Parish On Mobile replaces paper registers and scattered spreadsheets with a single platform for family registries, sacrament records, and small-community governance — with a web dashboard for the office and a mobile app for everyone else.",
+    "ctaDemo": "Request a Demo",
+    "ctaFeatures": "Explore Features",
+    "dashboard": {
+      "title": "Diocese Overview",
+      "live": "Live",
+      "stats": {
+        "parishes": "Parishes",
+        "families": "Families",
+        "members": "Members",
+        "sacraments": "Sacraments Recorded"
+      },
+      "units": {
+        "unit1": "St. Mary’s BCC 3",
+        "unit2": "Holy Family BCC 7",
+        "unit3": "St. Joseph BCC 1"
+      }
+    }
+  },
+  "featuresSection": {
+    "heading": "Everything a parish office needs, organized around how the Church actually works.",
+    "subheading": "From individual sacrament records to diocese-wide reporting, every feature is built for parish and diocesan staff — not adapted from generic business software."
+  },
+  "featureGroups": [
+    {
+      "heading": "Registry & Sacraments",
+      "intro": "The permanent record of your parish, kept accurate and accessible.",
+      "features": [
+        {
+          "title": "Family & member registry",
+          "description": "Digital family records with member profiles, relationship types, contact details, and photos — replacing paper registers and spreadsheets."
+        },
+        {
+          "title": "Sacrament records",
+          "description": "Baptism, First Holy Communion, Confirmation, Marriage, and Death records, each with a verification and review status."
+        },
+        {
+          "title": "Fee & contribution tracking",
+          "description": "Track parish and family fees as paid, unpaid, overdue, or waived, so the office always knows where each family stands."
+        }
+      ]
+    },
+    {
+      "heading": "Community & Governance",
+      "intro": "Built around how Catholic parishes actually organize — down to the smallest community.",
+      "features": [
+        {
+          "title": "Multi-parish & diocese hierarchy",
+          "description": "Manage multiple parishes from one platform, with each parish keeping its own families, members, and records."
+        },
+        {
+          "title": "BCC / small community structure",
+          "description": "Model Basic Christian Communities (BCCs) as sub-parish units, each with assigned leaders and executives."
+        },
+        {
+          "title": "Meetings & leadership tracking",
+          "description": "Schedule BCC meetings with host family and agenda, and maintain a roster of leaders and executives with contact details."
+        }
+      ]
+    },
+    {
+      "heading": "Dashboards & Reporting",
+      "intro": "See the state of every community and every office, at a glance.",
+      "features": [
+        {
+          "title": "Live parish dashboard",
+          "description": "Real-time counts of parishes, families, members, and sacraments, plus who is active in the system right now."
+        },
+        {
+          "title": "Data completeness by unit",
+          "description": "Track registration progress against targets for every BCC — families and members entered versus expected — with visual progress bars."
+        },
+        {
+          "title": "Leader dashboard",
+          "description": "BCC leaders get a focused view: their community’s numbers, birthdays this month, upcoming meetings, and their executive team."
+        },
+        {
+          "title": "Pending review queue",
+          "description": "Surface records awaiting approval by community, so nothing sits unverified indefinitely."
+        }
+      ]
+    },
+    {
+      "heading": "Communication & Payments",
+      "intro": "Keep parishioners informed and offerings organized.",
+      "features": [
+        {
+          "title": "Parish events",
+          "description": "Create events with venue, seating, fees, and a brochure, so parishioners always know what is coming up."
+        },
+        {
+          "title": "News & announcements",
+          "description": "Publish text and video announcements to the parish, with scheduled publish and unpublish dates."
+        },
+        {
+          "title": "Email & push notifications",
+          "description": "Automatic email notifications for registration and approval workflows, with push notifications to the mobile app."
+        },
+        {
+          "title": "Online payments",
+          "description": "Accept fees and donations online through integrated payment processing."
+        }
+      ]
+    },
+    {
+      "heading": "Security & Access",
+      "intro": "Sensitive family and sacramental data, handled with care.",
+      "features": [
+        {
+          "title": "Role-based access control",
+          "description": "Superusers, BCC leaders, and individual users each see exactly what they are permitted to — leaders are automatically scoped to their own community."
+        },
+        {
+          "title": "Approval workflow",
+          "description": "New accounts self-register and stay pending until a parish administrator approves them — no unvetted access."
+        },
+        {
+          "title": "Full audit trail",
+          "description": "Every change to parish data is logged, so the office can always answer \"who changed what, and when.\""
+        }
+      ]
+    }
+  ],
+  "forParishes": {
+    "parishBadge": "For Parishes",
+    "parishTitle": "Run the parish office with less paperwork.",
+    "parishPoints": [
+      "Replace paper family registers with a searchable digital record.",
+      "Record baptisms, marriages, confirmations, and funerals with proper verification.",
+      "Track fees and contributions without a separate spreadsheet.",
+      "Publish events and announcements the whole parish can see."
+    ],
+    "dioceseBadge": "For Dioceses",
+    "dioceseTitle": "See every parish and community, all in one view.",
+    "diocesePoints": [
+      "Oversee every parish from one dashboard — no more emailing for numbers.",
+      "See registration progress by community, with targets and completion rates.",
+      "Monitor active users and pending approvals across the diocese in real time.",
+      "Give every Basic Christian Community its own leaders, executives, and meeting record."
+    ]
+  },
+  "platform": {
+    "heading": "One platform, two ways to use it.",
+    "subheading": "A full web dashboard for the parish office and diocesan administrators, and a companion mobile app for BCC leaders and staff on the move.",
+    "web": {
+      "title": "Web Admin Dashboard",
+      "description": "Manage parishes, families, sacraments, fees, and communities from a browser. Built for office staff who need speed, search, and bulk record-keeping.",
+      "points": [
+        "Full CRUD for every record type, with search and pagination",
+        "Live stats and data-completeness dashboards",
+        "Role-based views for superusers and BCC leaders",
+        "Bilingual interface (English / Malayalam)"
+      ]
+    },
+    "mobile": {
+      "title": "Mobile App",
+      "description": "A native app for Android so BCC leaders and members can look up records, log sacraments, and check upcoming events without a desktop.",
+      "points": [
+        "Family, member, and sacrament records on the go",
+        "Role-aware dashboard with community stats",
+        "Event and meeting visibility for leaders",
+        "Same secure login as the web dashboard"
+      ]
+    }
+  },
+  "security": {
+    "heading": "Sacramental records deserve careful handling.",
+    "subheading": "Family and sacrament data is sensitive. Access, approvals, and changes are controlled and logged from day one.",
+    "points": [
+      {
+        "title": "Role-based access control",
+        "description": "Superusers, BCC leaders, and individual members each see only what they’re permitted to. Leaders are automatically scoped to their own community's data."
+      },
+      {
+        "title": "Approval-gated accounts",
+        "description": "New accounts self-register but stay pending until a parish administrator approves them, so access is always vetted."
+      },
+      {
+        "title": "Full audit trail",
+        "description": "Every change to family, member, and sacrament data is logged — who changed it, and when."
+      },
+      {
+        "title": "Bilingual by design",
+        "description": "The platform ships with English and Malayalam out of the box, built to serve diverse parish communities."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Bring your parish records into one place.",
+    "subheading": "Whether you manage a single parish or an entire diocese, Parish On Mobile gives your office the tools to keep records accurate, communities organized, and everyone informed.",
+    "whatsappButton": "Chat with us on WhatsApp",
+    "whatsappNote": "We typically reply within a few hours.",
+    "whatsappMessage": "Hi, I'd like to know more about Parish On Mobile."
+  },
+  "whatsappPopup": {
+    "title": "Questions about Parish On Mobile?",
+    "message": "Chat with our team on WhatsApp — we usually reply within a few hours.",
+    "cta": "Chat on WhatsApp",
+    "dismiss": "Close",
+    "launcherLabel": "Chat on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Parish On Mobile"
+  }
+}
