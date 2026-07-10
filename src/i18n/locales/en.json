@@ -4,6 +4,7 @@
     "parishes": "For Parishes",
     "dioceses": "For Dioceses",
     "platform": "Platform",
+    "pricing": "Pricing",
     "demo": "Request a Demo"
   },
   "hero": {
@@ -193,6 +194,20 @@
       {
         "title": "Bilingual by design",
         "description": "The platform ships with English and Malayalam out of the box, built to serve diverse parish communities."
+      }
+    ]
+  },
+  "flexibility": {
+    "heading": "Built around your parish, not the other way around.",
+    "subheading": "Every parish and diocese operates differently. Parish On Mobile adapts to how you work — and you only pay for what you actually use.",
+    "points": [
+      {
+        "title": "Customized to your needs",
+        "description": "Enable only the modules your parish or diocese needs — sacrament records, BCC governance, events, payments, or the full suite. We configure the feature set around how you actually operate, not a rigid template."
+      },
+      {
+        "title": "Pay only for what you use",
+        "description": "No bloated all-in-one packages. Pricing scales with the features you switch on, so a single parish and a multi-parish diocese both pay only for what serves them — keeping the platform cost-effective at any size."
       }
     ]
   },

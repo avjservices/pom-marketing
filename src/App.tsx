@@ -4,6 +4,7 @@ import FeatureGrid from './components/FeatureGrid'
 import ForParishes from './components/ForParishes'
 import PlatformSection from './components/PlatformSection'
 import SecuritySection from './components/SecuritySection'
+import FlexibilitySection from './components/FlexibilitySection'
 import CTASection from './components/CTASection'
 import Footer from './components/Footer'
 import WhatsAppPopup from './components/WhatsAppPopup'
@@ -18,6 +19,7 @@ export default function App() {
         <ForParishes />
         <PlatformSection />
         <SecuritySection />
+        <FlexibilitySection />
         <CTASection />
       </main>
       <Footer />

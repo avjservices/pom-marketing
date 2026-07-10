@@ -10,6 +10,7 @@ export default function Header() {
     { href: '#parishes', label: t('nav.parishes') },
     { href: '#dioceses', label: t('nav.dioceses') },
     { href: '#platform', label: t('nav.platform') },
+    { href: '#pricing', label: t('nav.pricing') },
   ]
 
   return (
